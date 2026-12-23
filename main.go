@@ -1,7 +1,7 @@
 package main
 
 import (
-	"github.com/okzk/env-injector/envinjector"
+	"github.com/ca-ssg/env-injector/envinjector"
 	"log"
 	"os"
 	"os/exec"

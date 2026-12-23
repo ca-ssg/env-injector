@@ -1,4 +1,4 @@
-module github.com/okzk/env-injector
+module github.com/ca-ssg/env-injector
 
 go 1.19
 

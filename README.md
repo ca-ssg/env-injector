@@ -3,9 +3,17 @@
 A simple tool to inject credentials into environment variables from AWS Secrets Manager
 and/or Systems Manager Parameter Store.
 
+This is a fork of [okzk/env-injector](https://github.com/okzk/env-injector).
+
 ## Install
 
-Download from [releases](https://github.com/okzk/env-injector/releases).
+Download from [releases](https://github.com/ca-ssg/env-injector/releases).
+
+Or install with `go install`:
+
+``` bash
+$ go install github.com/ca-ssg/env-injector@latest
+```
 
 ## How to use
 
